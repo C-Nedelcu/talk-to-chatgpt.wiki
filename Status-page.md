@@ -15,3 +15,5 @@ If it doesn't, check the settings: try changing the voice settings, reset everyt
 4. What if it worked well for a bit, and suddenly nothing works correctly anymore? In that case, try restarting your browser. There is sometimes [a bug with Chromium's voice API](https://stackoverflow.com/questions/21947730/chrome-speech-synthesis-with-longer-texts), when the bug occurs, it can completely jam the API until you restart your browser.
 
 5. Do you have another problem that isn't listed here? Please visit the [project page](https://github.com/C-Nedelcu/talk-to-chatgpt), read the FAQ section, and if you answer still isn't in there, please ask your questions by clicking on the 'Issues' tab at the top of the page.
+
+## If nothing here was helpful and you still have an issue, please click on the 'Issues' tab at the top of the page and describe your issue. I will do my best to address it as soon as possible.
