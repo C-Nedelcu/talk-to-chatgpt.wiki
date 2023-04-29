@@ -1,0 +1,1 @@
+This page will provide information and support about the current status of Talk-to-ChatGPT.
