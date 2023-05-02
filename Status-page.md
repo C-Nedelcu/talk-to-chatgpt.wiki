@@ -1,6 +1,9 @@
 This page will provide information and support about the current status of Talk-to-ChatGPT.
 If OpenAI update ChatGPT and break support for this extension, I will update the status here.
 
+* Current version on Chrome Store: v2.6.0 (latest)
+* Current version on Edge Store: v2.4.0 (old, v2.6.0 is currently pending approval)
+
 # Current status: functional
 
 As long as you have the latest version installed on your web browser, the extension should work.
