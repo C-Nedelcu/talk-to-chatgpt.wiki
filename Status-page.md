@@ -4,7 +4,7 @@ If OpenAI update ChatGPT and break support for this extension, I will update the
 * Current version on Chrome Store: v2.6.0 (latest)
 * Current version on Edge Store: v2.4.0 (old, v2.6.0 is currently pending approval)
 
-# Current status: functional
+# Current status: PROBLEM! an update of the ChatGPT page has broken automatic sending of messages. You have to click the send button manually for the time being. We are working on a fix (as of June 2, 2023)
 
 As long as you have the latest version installed on your web browser, the extension should work.
 If it doesn't, check the settings: try changing the voice settings, reset everything to default values. Try changing the voices and languages. 
