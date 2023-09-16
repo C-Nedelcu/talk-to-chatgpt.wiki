@@ -4,7 +4,7 @@ If OpenAI update ChatGPT and break support for this extension, I will update the
 * Current version on Chrome Store: v2.6.2 (latest)
 * Current version on Edge Store: v2.6.2 (latest)
 
-# Current status: ISSUES WITH TEXT-TO-SPEECH
+# Current status: ISSUES WITH ELEVENLABS TEXT-TO-SPEECH
 16/09/2023: lots of users are reporting issues with text to speech. A bugfix is being prepared, the extension should update to 2.7.0 shortly.
 
 ---
