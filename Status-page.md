@@ -11,7 +11,7 @@ No issues at the moment, Talk-To-ChatGPT should work fine provided you are using
 As long as you have the latest version installed on your web browser, the extension should work.
 If it doesn't, check the settings: try changing the voice settings, reset everything to default values. Try changing the voices and languages. 
 
-1. This extension is only designed for Chromium-based desktop browsers such as Google Chrome or Microsoft Edge. If it doesn't work in your specific browser, it's because your browser doesn't support the necessary APIs. There is no need to contact us to add support to another browser, we can't do anything about it. Support for these APIs must be implemented by the browser itself.
+1. This extension is only designed for Google Chrome or Microsoft Edge. If it doesn't work in your specific browser, I am afraid it's because your browser doesn't support the necessary APIs. Unfortunately, there is no need to contact us to add support for another browser, because we can't do anything about it: support for these APIs must be implemented by the browser itself.
 
 2. What to do if the computer isn't recognizing text when you speak? Did you make sure to give permission to use your microphone? Is the microphone recording volume high enough? Check this [speech recognition test page](https://www.google.com/intl/en/chrome/demos/speech.html). If the speech recognition isn't working on that page, then it won't work on Talk-to-ChatGPT. Also, for Mac users, make sure your laptop's lid isn't in a closed state (because of [this](https://thehackernews.com/2018/10/apple-macbook-microphone.html)).
 
