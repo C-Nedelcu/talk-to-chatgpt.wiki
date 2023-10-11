@@ -1,11 +1,14 @@
 This page will provide information and support about the current status of Talk-to-ChatGPT.
 If OpenAI update ChatGPT and break support for this extension, I will update the status here.
 
-* Current version on Chrome Store: v2.8.0 (latest)
-* Current version on Edge Store: v2.8.0 (latest)
-* Current version on GitHub available for manual install: v2.8.0 (latest) read the home page to find out how to install manually
+* Current version on Chrome Store: v2.8.1 (latest)
+* Current version on Edge Store: v2.8.0 (NOT latest)
+* Current version on GitHub available for manual install: v2.8.1 (latest) read the home page to find out how to install manually
 
-# Current status: (Oct.9) temporarily unpublished from the Chrome store pending resolution of recent issue with OpenAI's addition of the image upload dialog
+# Current status: V2.8.1 - working OK
+-----
+Oct. 9th, 2023: 
+Temporarily unpublished from the Chrome store pending resolution of recent issue with OpenAI's addition of the image upload dialog
 -----
 Oct. 8th, 2023:
 No issues at the moment, Talk-To-ChatGPT should work fine provided you are using Google Chrome (Desktop) or Microsoft Edge (Desktop). Reminder: other 
